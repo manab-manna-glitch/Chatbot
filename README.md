@@ -2,7 +2,7 @@
 
 A lightweight, responsive chatbot interface built with pure HTML, CSS, and JavaScript. Perfect for integrating into websites, learning web development, or as a foundation for more complex chatbot systems.
 
-![ChatBot Preview](assets/preview.png) <!-- Add a screenshot if available -->
+![ChatBot Preview](chatbot.png) <!-- Add a screenshot if available -->
 
 ## ✨ Features
 
